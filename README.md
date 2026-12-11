@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:22d3ee&height=220&section=header&text=Shivangi%20Singh&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=55"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:22d3ee&height=220&section=header&text=Shivangi%20Singh&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=55"/>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com/?lines=Data+Science+%26+ML+Undergrad;B.Tech+CSE+Student;Turning+Data+Into+Decisions&font=Fira+Code&center=true&width=600&height=45&color=0891B2&vCenter=true&size=24" alt="Typing animation: Data Science and ML Undergrad" /></p>
+<img src="https://readme-typing-svg.demolab.com/?lines=Data+Science+%26+ML+Undergrad;B.Tech+CSE+Student;Turning+Data+Into+Decisions;Building+Explainable+AI+Systems&font=Fira+Code&center=true&width=600&height=45&color=0891B2&vCenter=true&size=24&pause=1000" alt="Typing animation"/>
 
 <br/>
 
@@ -16,16 +16,15 @@
 
 </div>
 
-
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 👩‍💻 About Me
+
+<img align="right" src="assets/role-illustration.svg" alt="Animated neural network" width="320"/>
 
 I'm a Computer Science undergraduate at **Lovely Professional University**, specializing in **Artificial Intelligence and Machine Learning**, with a **Minor in Data Science**.
 
 I love turning raw data into intelligent systems — from training deep learning models for medical imaging, to building explainable ML pipelines, to designing analytics dashboards that drive real decisions.
-
-<img align="right" src="role-illustration.svg" alt="AI/ML Engineer • Data Scientist" width="320"/>
 
 - 🔭 I'm currently building **end-to-end ML systems with real-world impact**
 - 🌱 I'm currently exploring **Deep Learning, Computer Vision, NLP & Explainable AI**
@@ -34,16 +33,20 @@ I love turning raw data into intelligent systems — from training deep learning
 
 <br clear="right"/>
 
----
+<div align="center">
+<img src="assets/about-terminal.svg" width="700" alt="Animated terminal introducing Shivangi"/>
+</div>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🧰 Tech Stack
 
+<div align="center">
+<img src="assets/skills-marquee.svg" width="100%" alt="Scrolling list of technologies"/>
+</div>
+
 ### Languages
-<p>
 <img src="https://skillicons.dev/icons?i=python,java,sql"/>
-</p>
 
 ### AI / ML Libraries & Frameworks
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -61,9 +64,7 @@ I love turning raw data into intelligent systems — from training deep learning
 ![LibROSA](https://img.shields.io/badge/LibROSA-D2691E?style=flat-square)
 
 ### Databases & Big Data
-<p>
 <img src="https://skillicons.dev/icons?i=mysql"/>
-</p>
 
 ![Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black)
 ![HBase](https://img.shields.io/badge/HBase-B22222?style=flat-square)
@@ -71,9 +72,7 @@ I love turning raw data into intelligent systems — from training deep learning
 ![Hadoop](https://img.shields.io/badge/Hadoop%20HDFS-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
 
 ### Cloud, Tools & Platforms
-<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode"/>
-</p>
 
 ![IBM Cloud](https://img.shields.io/badge/IBM%20Cloud-052FAD?style=flat-square&logo=ibm&logoColor=white)
 ![Watsonx](https://img.shields.io/badge/watsonx.ai-0F62FE?style=flat-square)
@@ -85,9 +84,7 @@ I love turning raw data into intelligent systems — from training deep learning
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
----
-
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🧠 Core Competencies
 
@@ -118,9 +115,7 @@ I love turning raw data into intelligent systems — from training deep learning
 </tr>
 </table>
 
----
-
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -193,9 +188,7 @@ I love turning raw data into intelligent systems — from training deep learning
 
 </table>
 
----
-
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📜 Certifications
 
@@ -210,44 +203,33 @@ I love turning raw data into intelligent systems — from training deep learning
 <tr><td>🏅</td><td>AWS APAC Solutions Architecture Virtual Experience</td></tr>
 </table>
 
----
-
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📈 GitHub Analytics
 
 <div align="center">
 
-<br/>
-
 <img src="https://github-readme-stats.vercel.app/api?username=ShivangiSingh13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ShivangiSingh13&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=ShivangiSingh13&theme=tokyonight&hide_border=true" width="49%"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivangiSingh13&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivangiSingh13&theme=tokyo-night&hide_border=true&bg_color=0b1220&color=22d3ee&line=0891b2&point=ecfeff&area=true&area_color=0891b2" width="100%" alt="Contribution activity graph"/>
+
 </div>
 
----
-
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🐍 Contribution Snake
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake.svg" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
+</picture>
 </div>
 
-<details>
-<summary>⚙️ How to enable the snake animation (one-time setup)</summary>
-<br>
-
-Add a GitHub Action to your repo (`.github/workflows/snake.yml`) using the [`Platane/snk`](https://github.com/Platane/snk) action, which generates the animated contribution snake above automatically on a schedule.
-
-</details>
-
----
-
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 💬 Let's Connect
 
@@ -258,9 +240,7 @@ I'm always open to discussing **AI/ML projects and data science collaborations**
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivangi131/)
 [![Email](https://img.shields.io/badge/Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2005shivangisingh@gmail.com)
 
-<br/>
-
-> *"Learning never exhausts the mind. Every project is another step toward innovation."*
+<img src="https://readme-typing-svg.demolab.com/?lines=Learning+never+exhausts+the+mind.;Every+project+is+another+step+toward+innovation.&font=Fira+Code&center=true&width=620&height=40&color=22D3EE&vCenter=true&size=16&pause=1500" alt="Quote"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:22d3ee&height=120&section=footer"/>
 
