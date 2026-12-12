@@ -16,12 +16,11 @@
 
 <img src="assets/open-to-work.svg" width="440" alt="Open to work"/>
 
-</div>
-
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 👩‍💻 About Me
 
+</div>
 <img align="right" src="assets/role-illustration.svg" alt="Animated neural network" width="320"/>
 
 I'm a Computer Science undergraduate at **Lovely Professional University**, specializing in **Artificial Intelligence and Machine Learning**, with a **Minor in Data Science**.
@@ -41,6 +40,8 @@ I love turning raw data into intelligent systems — from training deep learning
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
+<div align="center">
+  
 ## 🧰 Tech Stack
 
 <div align="center">
@@ -88,8 +89,7 @@ I love turning raw data into intelligent systems — from training deep learning
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🧠 Core Competencies
-
+## 🧠 Core Competencies  
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -193,7 +193,7 @@ I love turning raw data into intelligent systems — from training deep learning
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📜 Certifications
-
+  
 <table>
 <tr><td>🏅</td><td>IBM SkillsBuild AI & Machine Learning Internship</td></tr>
 <tr><td>🏅</td><td>Oracle AI Foundations Associate</td></tr>
@@ -209,23 +209,15 @@ I love turning raw data into intelligent systems — from training deep learning
 
 ## 📈 GitHub Analytics
 
-<div align="center">
-
 ![](https://github-readme-stats.shion.dev/api?username=ShivangiSingh13&theme=blue-green&hide_border=false&include_all_commits=true&count_private=false)
 
-<br/>
-
 ![](https://streak-stats.demolab.com/?user=ShivangiSingh13&theme=blue-green&hide_border=false)
-
-<br/>
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShivangiSingh13&theme=blue-green&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
 
 [![](https://komarev.com/ghpvc/?username=ShivangiSingh13&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
@@ -249,8 +241,6 @@ I love turning raw data into intelligent systems — from training deep learning
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 💬 Let's Connect
-
-<div align="center">
 
 I'm always open to discussing **AI/ML projects and data science collaborations**.
 
