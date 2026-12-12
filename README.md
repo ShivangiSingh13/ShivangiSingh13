@@ -14,13 +14,15 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ShivangiSingh13&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS)
 
+<img src="assets/open-to-work.svg" width="440" alt="Open to work"/>
+
 </div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 👩‍💻 About Me
 
-<img align="right" src="role-illustration.svg" alt="Animated neural network" width="320"/>
+<img align="right" src="assets/role-illustration.svg" alt="Animated neural network" width="320"/>
 
 I'm a Computer Science undergraduate at **Lovely Professional University**, specializing in **Artificial Intelligence and Machine Learning**, with a **Minor in Data Science**.
 
@@ -34,15 +36,15 @@ I love turning raw data into intelligent systems — from training deep learning
 <br clear="right"/>
 
 <div align="center">
-<img src="about-terminal.svg" width="700" alt="Animated terminal introducing Shivangi"/>
+<img src="assets/about-terminal.svg" width="700" alt="Animated terminal introducing Shivangi"/>
 </div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🧰 Tech Stack
 
 <div align="center">
-<img src="skills-marquee.svg" width="100%" alt="Scrolling list of technologies"/>
+<img src="assets/skills-marquee.svg" width="100%" alt="Scrolling list of technologies"/>
 </div>
 
 ### Languages
@@ -84,7 +86,7 @@ I love turning raw data into intelligent systems — from training deep learning
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🧠 Core Competencies
 
@@ -115,121 +117,65 @@ I love turning raw data into intelligent systems — from training deep learning
 </tr>
 </table>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
+<!-- Tip: replace each ?tab=repositories&q=... link with the direct repo URL -->
 <table>
-<tr>
-<th align="left">Project</th>
-<th align="left">Description</th>
-<th align="left">Tech Stack</th>
-</tr>
-
-<tr>
-<td>🫁 <b>AI-Based Tuberculosis Detection System</b></td>
-<td>Deep learning system for tuberculosis detection from chest X-rays with explainable AI using Grad-CAM visualization</td>
-<td><img src="https://img.shields.io/badge/ResNet50-0E7490?style=flat-square"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Grad--CAM-22D3EE?style=flat-square"/></td>
-</tr>
-
-<tr>
-<td>💻 <b>CodeCampus – Online Coding Platform</b></td>
-<td>Coding platform featuring authentication, coding challenges, submissions, leaderboards, and contest management</td>
-<td><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/></td>
-</tr>
-
-<tr>
-<td>🤝 <b>CollabDocs – Real-Time Collaborative Editor</b></td>
-<td>Google Docs-inspired collaborative editor with real-time synchronization, authentication, and multi-user editing</td>
-<td><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/></td>
-</tr>
-
-<tr>
-<td>📊 <b>School Education Analytics Dashboard</b></td>
-<td>Interactive Power BI dashboard analyzing UDISE+ education data with KPIs, DAX measures, and Power Query transformations</td>
-<td><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-0891B2?style=flat-square"/> <img src="https://img.shields.io/badge/Power%20Query-22D3EE?style=flat-square"/></td>
-</tr>
-
-<tr>
-<td>🤖 <b>Sahara AI – Welfare Scheme Assistant</b></td>
-<td>AI-powered chatbot that recommends government welfare schemes based on user profiles using NLP and LLM integration</td>
-<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/LLM-0891B2?style=flat-square"/></td>
-</tr>
-
-<tr>
-<td>📑 <b>Document Summarizer & Q/A Tool</b></td>
-<td>NLP application that summarizes long documents and answers questions using transformer-based language models</td>
-<td><img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/></td>
-</tr>
-
-<tr>
-<td>💼 <b>Employee Salary Prediction System</b></td>
-<td>Machine learning application predicting salaries with SHAP explainability and interactive visualization</td>
-<td><img src="https://img.shields.io/badge/Random%20Forest-0E7490?style=flat-square"/> <img src="https://img.shields.io/badge/SHAP-22D3EE?style=flat-square"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/></td>
-</tr>
-
-<tr>
-<td>📄 <b>AI Resume Builder</b></td>
-<td>ATS-friendly resume builder with customizable templates, live preview, and PDF export</td>
-<td><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/></td>
-</tr>
-
-<tr>
-<td>🧪 <b>Comparing Loss Functions using Robust Supervised Learning</b></td>
-<td>Comparative study of different loss functions in robust supervised learning, evaluated through Jupyter-based experiments</td>
-<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/></td>
-</tr>
-
-<tr>
-<td>📈 <b>Academic Dashboard using Excel</b></td>
-<td>Excel-based academic dashboard for analyzing and visualizing performance data</td>
-<td><img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/></td>
-</tr>
-
+<tr><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=tuberculosis"><img src="assets/card-tb.svg" width="100%" alt="tb project"/></a></td><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=codecampus"><img src="assets/card-codecampus.svg" width="100%" alt="codecampus project"/></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=collabdocs"><img src="assets/card-collabdocs.svg" width="100%" alt="collabdocs project"/></a></td><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=education"><img src="assets/card-education.svg" width="100%" alt="education project"/></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=sahara"><img src="assets/card-sahara.svg" width="100%" alt="sahara project"/></a></td><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=summarizer"><img src="assets/card-summarizer.svg" width="100%" alt="summarizer project"/></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=salary"><img src="assets/card-salary.svg" width="100%" alt="salary project"/></a></td><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=resume"><img src="assets/card-resume.svg" width="100%" alt="resume project"/></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=loss"><img src="assets/card-loss.svg" width="100%" alt="loss project"/></a></td><td width="50%" align="center"><a href="https://github.com/ShivangiSingh13?tab=repositories&q=dashboard"><img src="assets/card-excel.svg" width="100%" alt="excel project"/></a></td></tr>
 </table>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📜 Certifications
 
-<table>
-<tr><td>🏅</td><td>IBM SkillsBuild AI & Machine Learning Internship</td></tr>
-<tr><td>🏅</td><td>Oracle AI Foundations Associate</td></tr>
-<tr><td>🏅</td><td>Oracle Data Science Professional</td></tr>
-<tr><td>🏅</td><td>Google Cloud – Introduction to Generative AI</td></tr>
-<tr><td>🏅</td><td>IBM Databases & SQL</td></tr>
-<tr><td>🏅</td><td>Tata Group – GenAI Powered Data Analytics</td></tr>
-<tr><td>🏅</td><td>NPTEL Cloud Computing</td></tr>
-<tr><td>🏅</td><td>AWS APAC Solutions Architecture Virtual Experience</td></tr>
-</table>
+<div align="center">
+<img src="assets/cert-timeline.svg" width="100%" alt="Certification timeline"/>
+</div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📈 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShivangiSingh13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%"/>
-<img src="https://streak-stats.demolab.com/?user=ShivangiSingh13&theme=tokyonight&hide_border=true" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivangiSingh13&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="assets/github-stats.svg" width="49%" alt="GitHub stats"/>
+<img src="assets/coding-profiles.svg" width="49%" alt="LeetCode and HackerRank"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivangiSingh13&theme=tokyo-night&hide_border=true&bg_color=0b1220&color=22d3ee&line=0891b2&point=ecfeff&area=true&area_color=0891b2" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🐍 Contribution Snake
+## 🏙️ 3D Contribution Skyline
+
+<div align="center">
+<img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution graph"/>
+</div>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 🐍 Contribution Snake & Pac-Man
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
+</picture>
 </div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 💬 Let's Connect
 
