@@ -220,14 +220,6 @@ I love turning raw data into intelligent systems — from training deep learning
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🏙️ 3D Contribution Skyline
-
-<div align="center">
-<img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution graph"/>
-</div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
 ## 🐍 Contribution Snake & Pac-Man
 
 <div align="center">
