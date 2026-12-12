@@ -208,17 +208,14 @@ I love turning raw data into intelligent systems — from training deep learning
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📈 GitHub Analytics
+![](https://github-readme-stats.shion.dev/api?username=ShivangiSingh13&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=ShivangiSingh13&theme=shadow_blue&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShivangiSingh13&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-<div align="center">
+---
+[![](https://komarev.com/ghpvc/?username=ShivangiSingh13&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<img src="assets/github-stats.svg" width="49%" alt="GitHub stats"/>
-<img src="assets/coding-profiles.svg" width="49%" alt="LeetCode and HackerRank"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivangiSingh13&theme=tokyo-night&hide_border=true&bg_color=0b1220&color=22d3ee&line=0891b2&point=ecfeff&area=true&area_color=0891b2" width="100%" alt="Contribution activity graph"/>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## 🐍 Contribution Snake & Pac-Man
 
