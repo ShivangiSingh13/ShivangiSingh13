@@ -14,13 +14,15 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ShivangiSingh13&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS)
 
+<img src="assets/open-to-work.svg" width="440" alt="Open to work"/>
+
 </div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 👩‍💻 About Me
 
-<img align="right" src="role-illustration.svg" alt="Animated neural network" width="320"/>
+<img align="right" src="assets/role-illustration.svg" alt="Animated neural network" width="320"/>
 
 I'm a Computer Science undergraduate at **Lovely Professional University**, specializing in **Artificial Intelligence and Machine Learning**, with a **Minor in Data Science**.
 
@@ -34,15 +36,15 @@ I love turning raw data into intelligent systems — from training deep learning
 <br clear="right"/>
 
 <div align="center">
-<img src="about-terminal.svg" width="700" alt="Animated terminal introducing Shivangi"/>
+<img src="assets/about-terminal.svg" width="700" alt="Animated terminal introducing Shivangi"/>
 </div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🧰 Tech Stack
 
 <div align="center">
-<img src="skills-marquee.svg" width="100%" alt="Scrolling list of technologies"/>
+<img src="assets/skills-marquee.svg" width="100%" alt="Scrolling list of technologies"/>
 </div>
 
 ### Languages
@@ -84,7 +86,7 @@ I love turning raw data into intelligent systems — from training deep learning
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🧠 Core Competencies
 
@@ -115,7 +117,7 @@ I love turning raw data into intelligent systems — from training deep learning
 </tr>
 </table>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -188,7 +190,7 @@ I love turning raw data into intelligent systems — from training deep learning
 
 </table>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📜 Certifications
 
@@ -203,33 +205,44 @@ I love turning raw data into intelligent systems — from training deep learning
 <tr><td>🏅</td><td>AWS APAC Solutions Architecture Virtual Experience</td></tr>
 </table>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📈 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShivangiSingh13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%"/>
-<img src="https://streak-stats.demolab.com/?user=ShivangiSingh13&theme=tokyonight&hide_border=true" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivangiSingh13&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="assets/github-stats.svg" width="49%" alt="GitHub stats"/>
+<img src="assets/coding-profiles.svg" width="49%" alt="LeetCode and HackerRank"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivangiSingh13&theme=tokyo-night&hide_border=true&bg_color=0b1220&color=22d3ee&line=0891b2&point=ecfeff&area=true&area_color=0891b2" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🐍 Contribution Snake
+## 🏙️ 3D Contribution Skyline
+
+<div align="center">
+<img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution graph"/>
+</div>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 🐍 Contribution Snake & Pac-Man
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
+</picture>
 </div>
 
-<img src="divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 💬 Let's Connect
 
