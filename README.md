@@ -16,8 +16,6 @@
 
 <img src="assets/open-to-work.svg" width="440" alt="Open to work"/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
-
 ## 👩‍💻 About Me
 
 </div>
@@ -37,8 +35,6 @@ I love turning raw data into intelligent systems — from training deep learning
 <div align="center">
 <img src="assets/about-terminal.svg" width="700" alt="Animated terminal introducing Shivangi"/>
 </div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
   
@@ -87,8 +83,6 @@ I love turning raw data into intelligent systems — from training deep learning
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-<img src="assets/divider.svg" width="100%" alt=""/>
-
 ## 🧠 Core Competencies  
 <table>
 <tr>
@@ -116,8 +110,6 @@ I love turning raw data into intelligent systems — from training deep learning
 </td>
 </tr>
 </table>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -190,8 +182,6 @@ I love turning raw data into intelligent systems — from training deep learning
 
 </table>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
-
 ## 📜 Certifications
   
 <table>
@@ -204,8 +194,6 @@ I love turning raw data into intelligent systems — from training deep learning
 <tr><td>🏅</td><td>NPTEL Cloud Computing</td></tr>
 <tr><td>🏅</td><td>AWS APAC Solutions Architecture Virtual Experience</td></tr>
 </table>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📈 GitHub Analytics
 
@@ -237,8 +225,6 @@ I love turning raw data into intelligent systems — from training deep learning
   <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
 </picture>
 </div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 💬 Let's Connect
 
