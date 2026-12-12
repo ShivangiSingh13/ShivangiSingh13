@@ -16,9 +16,22 @@
 
 <img src="assets/open-to-work.svg" width="440" alt="Open to work"/>
 
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+</div>
+
+<br/>
+
+<div align="center">
+
 ## 👩‍💻 About Me
 
 </div>
+
 <img align="right" src="assets/role-illustration.svg" alt="Animated neural network" width="320"/>
 
 I'm a Computer Science undergraduate at **Lovely Professional University**, specializing in **Artificial Intelligence and Machine Learning**, with a **Minor in Data Science**.
@@ -36,13 +49,19 @@ I love turning raw data into intelligent systems — from training deep learning
 <img src="assets/about-terminal.svg" width="700" alt="Animated terminal introducing Shivangi"/>
 </div>
 
-<div align="center">
-  
-## 🧰 Tech Stack
+<br/>
 
 <div align="center">
-<img src="assets/skills-marquee.svg" width="100%" alt="Scrolling list of technologies"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
 </div>
+
+<br/>
+
+<div align="center">
+
+## 🧰 Tech Stack
+
+<img src="assets/skills-marquee.svg" width="100%" alt="Scrolling list of technologies"/>
 
 ### Languages
 <img src="https://skillicons.dev/icons?i=python,java,sql"/>
@@ -83,7 +102,20 @@ I love turning raw data into intelligent systems — from training deep learning
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-## 🧠 Core Competencies  
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+</div>
+
+<br/>
+
+<div align="center">
+
+## 🧠 Core Competencies
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -111,7 +143,20 @@ I love turning raw data into intelligent systems — from training deep learning
 </tr>
 </table>
 
+</div>
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+</div>
+
+<br/>
+
+<div align="center">
+
 ## 🚀 Featured Projects
+
+</div>
 
 <table>
 <tr>
@@ -182,8 +227,18 @@ I love turning raw data into intelligent systems — from training deep learning
 
 </table>
 
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+</div>
+
+<br/>
+
+<div align="center">
+
 ## 📜 Certifications
-  
+
 <table>
 <tr><td>🏅</td><td>IBM SkillsBuild AI & Machine Learning Internship</td></tr>
 <tr><td>🏅</td><td>Oracle AI Foundations Associate</td></tr>
@@ -195,6 +250,17 @@ I love turning raw data into intelligent systems — from training deep learning
 <tr><td>🏅</td><td>AWS APAC Solutions Architecture Virtual Experience</td></tr>
 </table>
 
+</div>
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+</div>
+
+<br/>
+
+<div align="center">
+
 ## 📈 GitHub Analytics
 
 ![](https://github-readme-stats.shion.dev/api?username=ShivangiSingh13&theme=blue-green&hide_border=false&include_all_commits=true&count_private=false)
@@ -203,18 +269,20 @@ I love turning raw data into intelligent systems — from training deep learning
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShivangiSingh13&theme=blue-green&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
----
+</div>
 
-[![](https://komarev.com/ghpvc/?username=ShivangiSingh13&icon=0&color=0)](https://visitcount.itsvg.in)
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+</div>
 
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
 
 ## 🐍 Contribution Snake & Pac-Man
 
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
@@ -224,7 +292,16 @@ I love turning raw data into intelligent systems — from training deep learning
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph-dark.svg"/>
   <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
 </picture>
+
 </div>
+
+<br/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+</div>
+<br/>
+
+<div align="center">
 
 ## 💬 Let's Connect
 
