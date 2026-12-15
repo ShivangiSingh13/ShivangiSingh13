@@ -1,4 +1,4 @@
-<div align="center">
+⁹<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:22d3ee&height=220&section=header&text=Shivangi%20Singh&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=55"/>
 
@@ -60,8 +60,6 @@ I love turning raw data into intelligent systems — from training deep learning
 <div align="center">
 
 ## 🧰 Tech Stack
-
-<img src="assets/skills-marquee.svg" width="100%" alt="Scrolling list of technologies"/>
 
 ### Languages
 <img src="https://skillicons.dev/icons?i=python,java,sql"/>
@@ -205,18 +203,6 @@ I love turning raw data into intelligent systems — from training deep learning
 <td>💼 <b>Employee Salary Prediction System</b></td>
 <td>Machine learning application predicting salaries with SHAP explainability and interactive visualization</td>
 <td><img src="https://img.shields.io/badge/Random%20Forest-0E7490?style=flat-square"/> <img src="https://img.shields.io/badge/SHAP-22D3EE?style=flat-square"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/></td>
-</tr>
-
-<tr>
-<td>📄 <b>AI Resume Builder</b></td>
-<td>ATS-friendly resume builder with customizable templates, live preview, and PDF export</td>
-<td><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/></td>
-</tr>
-
-<tr>
-<td>🧪 <b>Comparing Loss Functions using Robust Supervised Learning</b></td>
-<td>Comparative study of different loss functions in robust supervised learning, evaluated through Jupyter-based experiments</td>
-<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/></td>
 </tr>
 
 <tr>
