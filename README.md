@@ -71,13 +71,8 @@ I love turning raw data into intelligent systems — from training deep learning
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/🤗%20Transformers-FFD21E?style=flat-square)
-![SHAP](https://img.shields.io/badge/SHAP-0891B2?style=flat-square)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-![LibROSA](https://img.shields.io/badge/LibROSA-D2691E?style=flat-square)
 
 ### Databases & Big Data
 <img src="https://skillicons.dev/icons?i=mysql"/>
