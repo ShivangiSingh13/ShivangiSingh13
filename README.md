@@ -1,8 +1,8 @@
-⁹<div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:22d3ee&height=220&section=header&text=Shivangi%20Singh&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=55"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:002625,100:0e786e&height=220&section=header&text=Shivangi%20Singh&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=55"/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Data+Science+%26+ML+Undergrad;B.Tech+CSE+Student;Turning+Data+Into+Decisions;Building+Explainable+AI+Systems&font=Fira+Code&center=true&width=600&height=45&color=0891B2&vCenter=true&size=24&pause=1000" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com/?lines=Data+Science+%26+ML+Undergrad;B.Tech+CSE+Student;Turning+Data+Into+Decisions;Building+Explainable+AI+Systems&font=Fira+Code&center=true&width=600&height=45&color=0E786E&vCenter=true&size=24&pause=1000" alt="Typing animation"/>
 
 <br/>
 
@@ -12,7 +12,7 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/shivangi1315/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/2005shivangisin1)
 
-![Profile Views](https://komarev.com/ghpvc/?username=ShivangiSingh13&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=ShivangiSingh13&color=0e786e&style=for-the-badge&label=PROFILE+VIEWS)
 
 <img src="assets/open-to-work.svg" width="440" alt="Open to work"/>
 
@@ -21,7 +21,7 @@
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e786e,100:a3fcf0&height=4" width="100%" alt="divider"/>
 </div>
 
 <br/>
@@ -52,7 +52,7 @@ I love turning raw data into intelligent systems — from training deep learning
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e786e,100:a3fcf0&height=4" width="100%" alt="divider"/>
 </div>
 
 <br/>
@@ -100,7 +100,7 @@ I love turning raw data into intelligent systems — from training deep learning
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e786e,100:a3fcf0&height=4" width="100%" alt="divider"/>
 </div>
 
 <br/>
@@ -140,7 +140,7 @@ I love turning raw data into intelligent systems — from training deep learning
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e786e,100:a3fcf0&height=4" width="100%" alt="divider"/>
 </div>
 
 <br/>
@@ -161,7 +161,7 @@ I love turning raw data into intelligent systems — from training deep learning
 <tr>
 <td>🫁 <b>AI-Based Tuberculosis Detection System</b></td>
 <td>Deep learning system for tuberculosis detection from chest X-rays with explainable AI using Grad-CAM visualization</td>
-<td><img src="https://img.shields.io/badge/ResNet50-0E7490?style=flat-square"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Grad--CAM-22D3EE?style=flat-square"/></td>
+<td><img src="https://img.shields.io/badge/ResNet50-0E786E?style=flat-square"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Grad--CAM-A3FCF0?style=flat-square"/></td>
 </tr>
 
 <tr>
@@ -179,13 +179,13 @@ I love turning raw data into intelligent systems — from training deep learning
 <tr>
 <td>📊 <b>School Education Analytics Dashboard</b></td>
 <td>Interactive Power BI dashboard analyzing UDISE+ education data with KPIs, DAX measures, and Power Query transformations</td>
-<td><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-0891B2?style=flat-square"/> <img src="https://img.shields.io/badge/Power%20Query-22D3EE?style=flat-square"/></td>
+<td><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-0E786E?style=flat-square"/> <img src="https://img.shields.io/badge/Power%20Query-A3FCF0?style=flat-square"/></td>
 </tr>
 
 <tr>
 <td>🤖 <b>Sahara AI – Welfare Scheme Assistant</b></td>
 <td>AI-powered chatbot that recommends government welfare schemes based on user profiles using NLP and LLM integration</td>
-<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/LLM-0891B2?style=flat-square"/></td>
+<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/LLM-0E786E?style=flat-square"/></td>
 </tr>
 
 <tr>
@@ -197,7 +197,7 @@ I love turning raw data into intelligent systems — from training deep learning
 <tr>
 <td>💼 <b>Employee Salary Prediction System</b></td>
 <td>Machine learning application predicting salaries with SHAP explainability and interactive visualization</td>
-<td><img src="https://img.shields.io/badge/Random%20Forest-0E7490?style=flat-square"/> <img src="https://img.shields.io/badge/SHAP-22D3EE?style=flat-square"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/></td>
+<td><img src="https://img.shields.io/badge/Random%20Forest-0E786E?style=flat-square"/> <img src="https://img.shields.io/badge/SHAP-A3FCF0?style=flat-square"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/></td>
 </tr>
 
 <tr>
@@ -211,7 +211,7 @@ I love turning raw data into intelligent systems — from training deep learning
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e786e,100:a3fcf0&height=4" width="100%" alt="divider"/>
 </div>
 
 <br/>
@@ -235,7 +235,7 @@ I love turning raw data into intelligent systems — from training deep learning
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e786e,100:a3fcf0&height=4" width="100%" alt="divider"/>
 </div>
 
 <br/>
@@ -244,18 +244,18 @@ I love turning raw data into intelligent systems — from training deep learning
 
 ## 📈 GitHub Analytics
 
-![](https://github-readme-stats.shion.dev/api?username=ShivangiSingh13&theme=blue-green&hide_border=false&include_all_commits=true&count_private=false)
+![](https://github-readme-stats.shion.dev/api?username=ShivangiSingh13&bg_color=002625&title_color=a3fcf0&icon_color=a3fcf0&text_color=ffffff&hide_border=false&include_all_commits=true&count_private=false)
 
-![](https://streak-stats.demolab.com/?user=ShivangiSingh13&theme=blue-green&hide_border=false)
+![](https://streak-stats.demolab.com/?user=ShivangiSingh13&background=002625&ring=0E786E&fire=A3FCF0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A3FCF0&sideLabels=A3FCF0&dates=FFFFFF&hide_border=false)
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShivangiSingh13&theme=blue-green&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShivangiSingh13&bg_color=002625&title_color=a3fcf0&text_color=ffffff&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 </div>
 
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e786e,100:a3fcf0&height=4" width="100%" alt="divider"/>
 </div>
 
 <br/>
@@ -278,7 +278,7 @@ I love turning raw data into intelligent systems — from training deep learning
 
 <br/>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:22d3ee&height=4" width="100%" alt="divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e786e,100:a3fcf0&height=4" width="100%" alt="divider"/>
 </div>
 <br/>
 
@@ -291,8 +291,8 @@ I'm always open to discussing **AI/ML projects and data science collaborations**
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivangi131/)
 [![Email](https://img.shields.io/badge/Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2005shivangisingh@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Learning+never+exhausts+the+mind.;Every+project+is+another+step+toward+innovation.&font=Fira+Code&center=true&width=620&height=40&color=22D3EE&vCenter=true&size=16&pause=1500" alt="Quote"/>
+<img src="https://readme-typing-svg.demolab.com/?lines=Learning+never+exhausts+the+mind.;Every+project+is+another+step+toward+innovation.&font=Fira+Code&center=true&width=620&height=40&color=0E786E&vCenter=true&size=16&pause=1500" alt="Quote"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:22d3ee&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:002625,100:0e786e&height=120&section=footer"/>
 
 </div>
