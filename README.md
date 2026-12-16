@@ -130,7 +130,6 @@ I love turning raw data into intelligent systems — from training deep learning
 - Feature Engineering
 - Predictive Analytics (Classification & Regression)
 - Explainable AI (Grad-CAM, SHAP)
-- Dashboarding & Data Storytelling (Power BI)
 
 </td>
 </tr>
