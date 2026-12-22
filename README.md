@@ -267,7 +267,8 @@ I love turning raw data into intelligent systems — from training deep learning
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
 </picture>
-
+<br/>
+<br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph-dark.svg"/>
   <img src="https://raw.githubusercontent.com/ShivangiSingh13/ShivangiSingh13/pacman-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
